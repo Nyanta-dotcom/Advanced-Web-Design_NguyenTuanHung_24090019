@@ -1,0 +1,60 @@
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #212529;
+}
+
+.section {
+    width: 700px;
+    margin: 30px auto;
+}
+
+h1 {
+    text-align: center;
+    font-weight: 500;
+    font-size: 48px;
+}
+
+form p label {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+form input {
+    width: 65%;
+    padding: 10px 12px;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+button {
+    background: #212529;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    padding: 8px 16px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th {
+    background: #343a40;
+    color: #fff;
+    text-align: left;
+    padding: 12px;
+}
+
+td {
+    padding: 12px;
+}
+
+tfoot td {
+    border-top: 1px solid #dee2e6;
+}

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clothes</title>
+    <link rel="stylesheet" href="text.css">
+    <script src="text.js"></script>
+</head>
+<body>
+    <div class="section">
+        <h1>Clothes</h1>
+        <form id="frm">
+            <p>
+                <label>
+                    Product Name
+                    <input type="text" name="pname" id="pname">
+                </label>
+            </p>
+            <p>
+                <label>
+                    Product Quantity
+                    <input type="number" name="qty" id="qty">
+                </label>
+            </p>
+            <p>
+                <label>
+                    Product Price
+                    <input type="number" name="pri" id="pri">
+                </label>
+            </p>
+            <p>
+                <button type="button" onclick="add()">Add</button>
+            </p>
+        </form>
+        <table id="tb">
+            <thead id="thead">
+                <tr>
+                    <th>No</th>
+                    <th>Product</th>
+                    <th>Quantity</th>
+                    <th>Price</th>
+                    <th>Sub Total</th>
+                </tr>
+            </thead>
+            <tbody id="tbody"></tbody>
+            <tfoot>
+                <tr>
+                    <td>Total</td>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td id="total">0</td>
+                </tr>
+            </tfoot>
+        </table>
+    </div>
+</body>
+</html>
