@@ -1,0 +1,41 @@
+body {
+    margin: 0;                      /* bỏ lề mặc định của trình duyệt */
+    padding: 40px;                  /* chừa 40px đều cả 4 phía */
+    font-family: Arial, sans-serif; /* font chữ, các hộp bên trong cũng kế thừa */
+}
+
+.hang {                             /* khung cha chứa các hộp */
+    display: flex;                  /* xếp các hộp nằm ngang */
+    justify-content: center;        /* xếp các hộp vào giữa, hai bên bằng nhau */
+    flex-wrap: wrap;               /* hết chỗ thì xuống dòng */
+    gap: 40px;                      /* khoảng cách giữa các hộp */
+}
+
+.hop {                              /* kiểu chung cho mọi hộp */
+    width: 250px;                   /* chiều rộng */
+    height: 250px;                  /* chiều cao bằng chiều rộng -> hình vuông */
+    display: flex;                  /* bật flex để căn chữ bên trong */
+    align-items: center;            /* chữ vào giữa theo chiều dọc */
+    justify-content: center;        /* chữ vào giữa theo chiều ngang */
+    border-radius: 8px;             /* bo tròn 4 góc */
+    font-size: 24px;                /* cỡ chữ */
+    font-weight: bold;              /* chữ in đậm */
+    color: white;                   /* màu chữ trắng */
+}
+
+.xanh {
+    background-color: #1e63d6;      /* nền xanh dương */
+}
+
+.vang {
+    background-color: #ffd500;      /* nền vàng */
+    color: #222;                    /* chữ gần đen cho dễ đọc, ghi đè màu trắng ở .hop */
+}
+
+.do {
+    background-color: #d62828;      /* nền đỏ */
+}
+
+.tim {
+    background-color: #7b2cbf;      /* nền tím */
+}

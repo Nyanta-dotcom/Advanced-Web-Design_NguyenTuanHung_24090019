@@ -1,0 +1,18 @@
+.square1{ /* Class định dạng ô vuông màu xám (hàng chẵn) */
+            height: 20px; /* Chiều cao ô vuông là 20px */
+            width: 20px; /* Chiều rộng ô vuông là 20px */
+            float: left; /* Xếp các ô nằm ngang từ trái sang phải */
+            border: 1px solid gray; /* Viền dày 1px, nét liền, màu xám */
+            margin-left: 5px; /* Khoảng cách lề trái giữa các ô là 5px */
+            margin-bottom: 5px; /* Khoảng cách lề dưới giữa các hàng là 5px */
+            background: silver; /* Màu nền ô vuông là màu bạc (xám) */
+        }
+        .square2{ /* Class định dạng ô vuông màu đỏ (hàng lẻ) */
+            height: 20px; /* Chiều cao ô vuông là 20px */
+            width: 20px; /* Chiều rộng ô vuông là 20px */
+            float: left; /* Xếp các ô nằm ngang từ trái sang phải */
+            border: 1px solid gray; /* Viền dày 1px, nét liền, màu xám */
+            margin-left: 5px; /* Khoảng cách lề trái giữa các ô là 5px */
+            margin-bottom: 5px; /* Khoảng cách lề dưới giữa các hàng là 5px */
+            background: red; /* Màu nền ô vuông là màu đỏ */
+        }

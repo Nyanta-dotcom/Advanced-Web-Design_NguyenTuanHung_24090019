@@ -1,0 +1,25 @@
+body {
+    text-align: center;      /* mọi thứ nằm giữa */
+}
+
+/* Tiêu đề */
+h1 {
+    font-size: 30px;         /* cỡ 30 */
+    color: blue;             /* chữ màu xanh */
+    background-color: red;   /* nền đỏ */
+}
+
+/* Ảnh */
+img {
+    width: 300px;            /* rộng 300 */
+    height: 300px;           /* cao 300 */
+    border: 3px solid red;   /* viền đỏ */
+    object-fit: cover;       /* ảnh không bị méo */
+    object-position: top;    /* giữ phần trên của ảnh */
+}
+
+/* Nút Thanks */
+button {
+    color: blue;             /* chữ màu xanh */
+    font-size: 30px;
+}
