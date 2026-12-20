@@ -4,12 +4,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Clothes</title>
+    <!-- Nạp file CSS và JS bên ngoài -->
     <link rel="stylesheet" href="text.css">
     <script src="text.js"></script>
 </head>
 <body>
     <div class="section">
         <h1>Clothes</h1>
+        <!-- Form nhập sản phẩm: tên, số lượng, giá -->
         <form id="frm">
             <p>
                 <label>
@@ -30,10 +32,13 @@
                 </label>
             </p>
             <p>
+                <!-- type="button" để không gửi form/tải lại trang; bấm thì gọi hàm add() -->
                 <button type="button" onclick="add()">Add</button>
             </p>
         </form>
+        <!-- Bảng danh sách sản phẩm -->
         <table id="tb">
+            <!-- thead: dòng tiêu đề cột -->
             <thead id="thead">
                 <tr>
                     <th>No</th>
@@ -43,7 +48,9 @@
                     <th>Sub Total</th>
                 </tr>
             </thead>
+            <!-- tbody: ban đầu trống, JS sẽ chèn thêm dòng vào đây -->
             <tbody id="tbody"></tbody>
+            <!-- tfoot: dòng tổng tiền, ô id="total" được JS cập nhật -->
             <tfoot>
                 <tr>
                     <td>Total</td>
